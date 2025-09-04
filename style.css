@@ -1,0 +1,132 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+/* Header */
+header {
+    background: #333;
+    color: #fff;
+    padding: 1em 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 24px;
+    color: #fff;
+}
+
+/* Hero */
+.hero {
+    background: #eee;
+    text-align: center;
+    padding: 4em 1em;
+}
+
+.highlight {
+    color: #007BFF;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.7em 1.5em;
+    background: #007BFF;
+    color: white;
+    text-decoration: none;
+    margin-top: 1em;
+    border-radius: 5px;
+}
+
+/* About */
+.about {
+    padding: 3em 1em;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 600px;
+    margin: auto;
+}
+
+.about-content img {
+    max-width: 150px;
+    border-radius: 50%;
+    margin-bottom: 1em;
+}
+
+/* Projects */
+.projects {
+    padding: 3em 1em;
+    text-align: center;
+}
+
+.project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.project-card {
+    background: #fff;
+    padding: 1.5em;
+    border-radius: 8px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+.contact {
+    padding: 3em 1em;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+input, textarea {
+    padding: 0.8em;
+    font-size: 1em;
+}
+
+button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    padding: 0.8em;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1em 0;
+    margin-top: 2em;
+}
